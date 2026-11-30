@@ -9,4 +9,4 @@ AI, ML & Data: LangGraph, LangChain, Hugging Face Transformers, PEFT/QLoRA, PyTo
 
 Databases & Caching: PostgreSQL, MySQL, MongoDB, Redis, DynamoDB
 
-Cloud, DevOps & Infrastructure: AWS (EC2, S3, Lambda, IAM, CloudFront), Docker, Kubernetes, Linux, Nginx, GitHub Actions, CI/CD, Git
+Cloud, DevOps & Infrastructure: AWS (EC2, S3, Lambda, IAM, CloudFront), Docker, Kubernetes, Linux, Nginx,  Actions, CI/CD, Git
