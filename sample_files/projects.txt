@@ -1,0 +1,31 @@
+Projects
+Distributed Task Queue & Job Scheduler
+
+Python, FastAPI, Redis, Celery, Docker |
+
+Engineered an asynchronous background job processing engine supporting priority queues, exponential backoff retries, and dead-letter routing.
+
+Handled 15,000+ concurrent tasks per minute across containerized worker nodes with real-time Prometheus and Grafana telemetry.
+
+Autonomous Infrastructure Remediation Bot
+
+Python, LangGraph, SSH, Nginx, AWS EC2 | 
+
+Built an LLM-driven incident response agent that parses server error logs, diagnoses root causes, and executes safe rollback or restart commands.
+
+Integrated Slack approval gates and audit logging, cutting manual on-call triage time by 55%.
+
+Real-Time Collaborative Markdown Editor
+
+React, TypeScript, Node.js, WebSockets, Tailwind CSS | 
+
+Implemented conflict-free replicated data types (CRDTs) over WebSockets to support sub-50ms multi-user document synchronization.
+
+Added live syntax highlighting, version snapshots, and one-click PDF/HTML export.
+
+Fine-Tuned Sentiment & Intent Classifier
+
+PyTorch, Hugging Face PEFT (QLoRA), FastAPI, Docker | 
+Fine-tuned a 1B-parameter open-weights language model using 4-bit QLoRA on 80,000+ customer support tickets, boosting intent classification F1-score from 0.78 to 0.91.
+
+Quantized and packaged the merged weights into a lightweight REST microservice running under 3 GB VRAM.

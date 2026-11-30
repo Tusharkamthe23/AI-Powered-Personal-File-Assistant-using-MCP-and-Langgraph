@@ -1,0 +1,84 @@
+Sample resume content.
+**Aarav ####**
+Pune, Maharashtra, India | +91-xxxxx-xxxxx | 
+
+GitHub: [github.com/]
+
+---
+
+### Professional Summary
+
+Software Engineer with 3+ years of experience building scalable backend services, cloud automation workflows, and AI-powered web applications. Proficient in Python, React, and AWS infrastructure, with a strong track record of reducing deployment latency and automating incident remediation.
+
+---
+
+### Technical Skills
+
+* **Languages:** Python, C++, JavaScript (ES6+), SQL, Bash
+* **Frontend:** React, Next.js, Tailwind CSS, HTML5, CSS3
+* **Backend & APIs:** FastAPI, Flask, Node.js, RESTful APIs, GraphQL
+* **AI & Machine Learning:** LangChain, LangGraph, Hugging Face Transformers, FAISS, PyTorch
+* **Cloud & DevOps:** AWS (EC2, S3, Lambda, DynamoDB), Docker, Kubernetes, Nginx, GitHub Actions, Linux
+
+---
+
+### Experience
+
+**Software Engineer (Backend & Automation)**
+
+*$ Technologies Pvt. Ltd. — Bengaluru, India*
+
+*July 2024 – Present*
+
+* Architected and deployed microservices using Python (FastAPI) and Docker on AWS EC2, handling 50,000+ daily API requests with 99.95% uptime.
+* Built an automated log-triage and server remediation pipeline using Python and webhooks, cutting Mean Time to Resolution (MTTR) by 42%.
+* Optimized PostgreSQL database queries and implemented Redis caching, reducing average endpoint response time from 480ms to 110ms.
+
+**Junior Systems & Support Engineer**
+
+*Digital Solutions — Pune, India*
+
+*June 2023 – June 2024*
+
+* Automated routine Linux and Windows Server health checks using Python and Bash scripts, saving 12+ hours of manual operational effort per week.
+* Configured CI/CD pipelines via GitHub Actions for automated testing and containerized staging deployments.
+* Collaborated with product engineering teams to reproduce, isolate, and patch 150+ production bugs across customer-facing web portals.
+
+---
+
+### Projects
+
+**Multi-Agent Code & App Generator**
+
+*Python, LangGraph, React, FastAPI*
+
+* Designed a stateful multi-agent orchestration workflow coordinating Planner, Architect, and Developer agents to generate full-stack web applications from natural language prompts.
+* Implemented live preview sandboxing and automated dependency resolution, reducing boilerplate setup time by 70%.
+
+**Semantic Document Search Engine**
+
+*Python, FAISS, Hugging Face API, Streamlit*
+
+* Built a Retrieval-Augmented Generation (RAG) search tool indexing 10,000+ technical PDFs using dense vector embeddings.
+* Achieved sub-200ms semantic query retrieval with source citation highlighting.
+
+---
+
+### Education
+
+**Bachelor of Technology (B.Tech) in Computer Science and Engineering**
+
+*Institute of Technology — Pune, India*
+
+*2019 – 2023 | CGPA: 8.6 / 10.0*
+
+---
+
+### Certifications
+
+* AWS Certified Solutions Architect – Associate (2025)
+* Microsoft Certified: Azure AI Engineer Associate (2025)
+
+---
+
+If you need this in a specific format (such as JSON for an ATS parser, a PDF/DOCX file, or tailored to a different role like Frontend, Data Science, or Senior Manager), let me know!
