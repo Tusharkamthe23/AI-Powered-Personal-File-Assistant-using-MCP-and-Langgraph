@@ -1,12 +1,12 @@
 Technical Skills
 Programming Languages: Python, C++, TypeScript, JavaScript (ES6+), SQL, Bash
 
+Databases & Caching: PostgreSQL, MySQL, MongoDB, Redis, DynamoDB
+
 Frontend Development: React, Next.js, Tailwind CSS, HTML5, CSS3, Redux
 
 Backend & APIs: FastAPI, Flask, Node.js, Express, RESTful APIs, GraphQL, WebSockets
 
 AI, ML & Data: LangGraph, LangChain, Hugging Face Transformers, PEFT/QLoRA, PyTorch, FAISS, Pandas, NumPy
-
-Databases & Caching: PostgreSQL, MySQL, MongoDB, Redis, DynamoDB
 
 Cloud, DevOps & Infrastructure: AWS (EC2, S3, Lambda, IAM, CloudFront), Docker, Kubernetes, Linux, Nginx, GitHub Actions, CI/CD, Git
