@@ -1,31 +1,41 @@
-Projects
 Distributed Task Queue & Job Scheduler
 
-Python, FastAPI, Redis, Celery, Docker |
+Python, FastAPI, Redis, Celery, Docker, Prometheus, Grafana
 
-Engineered an asynchronous background job processing engine supporting priority queues, exponential backoff retries, and dead-letter routing.
+Architected a fault-tolerant, asynchronous background job processing engine supporting multi-tier priority queues, cron-based delayed scheduling, exponential backoff with jitter, and automated dead-letter queue (DLQ) routing for poison-pill tasks.
 
-Handled 15,000+ concurrent tasks per minute across containerized worker nodes with real-time Prometheus and Grafana telemetry.
+Scaled throughput to 15,000+ concurrent tasks per minute across horizontally auto-scaled, containerized worker nodes using Redis as a low-latency message broker and result backend.
+
+Built an observability pipeline exposing custom worker metrics (queue depth, task latency percentiles, failure rates) to Prometheus and Grafana, enabling proactive alerting and zero-downtime worker scaling.
+
+Implemented idempotency keys and distributed locks to prevent duplicate execution during network partitions or worker crashes.
 
 Autonomous Infrastructure Remediation Bot
 
-Python, LangGraph, SSH, Nginx, AWS EC2 | 
+Python, LangGraph, SSH, Nginx, AWS EC2, Slack API
 
-Built an LLM-driven incident response agent that parses server error logs, diagnoses root causes, and executes safe rollback or restart commands.
+Built a stateful, multi-agent incident response workflow using LangGraph that ingests real-time Nginx/application error logs, correlates anomalies against recent deployments, and diagnoses root causes.
 
-Integrated Slack approval gates and audit logging, cutting manual on-call triage time by 55%.
+Engineered a secure execution layer over Paramiko/SSH with strict command allowlisting and dry-run validation to perform automated service restarts, cache flushes, and rollback scripts on AWS EC2 instances.
+
+Integrated human-in-the-loop Slack approval gates for high-impact production actions alongside immutable JSON audit logs, reducing mean time to resolution (MTTR) and manual on-call triage time by 55%.
 
 Real-Time Collaborative Markdown Editor
 
-React, TypeScript, Node.js, WebSockets, Tailwind CSS | 
+React, TypeScript, Node.js, WebSockets, Yjs (CRDT), Tailwind CSS
 
-Implemented conflict-free replicated data types (CRDTs) over WebSockets to support sub-50ms multi-user document synchronization.
+Implemented state-based conflict-free replicated data types (CRDTs) over persistent WebSockets to guarantee eventual consistency and sub-50ms multi-user synchronization across concurrent edits and offline reconnects.
 
-Added live syntax highlighting, version snapshots, and one-click PDF/HTML export.
+Built live multiplayer presence indicators (cursor tracking, active user avatars), incremental syntax highlighting, and differential version snapshots backed by periodic persistence.
+
+Engineered a client-side and headless export pipeline supporting one-click, print-styled PDF and clean semantic HTML generation.
 
 Fine-Tuned Sentiment & Intent Classifier
 
-PyTorch, Hugging Face PEFT (QLoRA), FastAPI, Docker | 
-Fine-tuned a 1B-parameter open-weights language model using 4-bit QLoRA on 80,000+ customer support tickets, boosting intent classification F1-score from 0.78 to 0.91.
+PyTorch, Hugging Face PEFT (QLoRA), bitsandbytes, FastAPI, Docker
 
-Quantized and packaged the merged weights into a lightweight REST microservice running under 3 GB VRAM.
+Fine-tuned a 1B-parameter open-weights causal LLM using 4-bit NormalFloat (NF4) QLoRA on 80,000+ noisy, multi-label customer support tickets, boosting macro intent classification F1-score from 0.78 to 0.91.
+
+Designed a structured output parsing and confidence-thresholding pipeline to route low-confidence edge cases to fallback queues, reducing false-positive automated responses by 34%.
+
+Merged LoRA adapters, quantized weights, and containerized the inference engine as an async FastAPI microservice with dynamic batching, maintaining sub-80ms p95 latency under a 3 GB VRAM footprint.
